@@ -1,5 +1,11 @@
 # PICA-Daten-Verarbeitung mit Catmandu 
 
+## Installation
+
+~~~
+cpnam Catmandu::PICA
+~~~
+
 ## Konfiguration
 
 In der Konfigurationsdatei `catmandu.yml` lassen sich häufig benötigte Einstellungen angeben, so dass sie nicht bei jedem Aufruf von `catmandu` mit angegeben werden.
